@@ -174,7 +174,7 @@ jupyter notebook
 Lalu buka file:
 
 ```text
-Tugas_3_KMeans_Clustering_Format_Kosong.ipynb
+Tugas_3_KMeans_Clustering.ipynb
 ```
 
 Pastikan file `go_track_tracks.csv` berada di folder yang sama dengan notebook.
